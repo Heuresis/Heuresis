@@ -29,6 +29,7 @@ runtime is replaceable. What stays is the encoded company.
 | [Growth-Operator-Agency](https://github.com/Heuresis/Growth-Operator-Agency) | High-ticket creator business, encoded — 41 agents across foundations, marketing, nurture, sales, launch, scale, partnerships |
 | [YouTube-Agency](https://github.com/Heuresis/YouTube-Agency) | YouTube channel, encoded — agents for ideation, hooks, retention, scripts, thumbnails, distribution |
 | [LinkedIn-Agency](https://github.com/Heuresis/LinkedIn-Agency) | B2B LinkedIn agency, encoded — ghostwriting, outbound, qualification, fulfillment, high-ticket programs |
+| [Clipping-Agency](https://github.com/Heuresis/Clipping-Agency) | Clipping agency, encoded — acquisition, onboarding, moment-scoring, editing, account warmup, distribution |
 
 Each workspace is an org chart in code. Clone the folder, fill in
 `company.yaml`, and hand it to the agentic tool of your choice.
