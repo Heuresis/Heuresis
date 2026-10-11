@@ -1,69 +1,51 @@
-<div align="center">
+# Heuresis
 
-<img src="hero.png" width="100%" alt="Heuresis — Encode Your Dream Company">
+### Your company, encoded.
 
-<br/>
-<br/>
+Every business has its own knowledge, judgment, and way of getting
+work done. Much of it lives across documents, tools, conversations,
+and people’s heads.
 
-A workspace you own. Every department encoded.
+Heuresis is building the encoding layer for businesses: turning
+that knowledge into a company workspace that people and AI can
+understand and use.
 
-[Website](https://heuresis.ai) · [Manifesto](https://heuresis.ai/manifesto) · [Method](https://heuresis.ai/method) · [Templates](https://heuresis.ai/templates)
+The goal is a workspace you own, can inspect, and can improve as
+your business grows.
 
-</div>
+## What does it mean to encode a company?
 
----
+Make how the business works explicit:
 
-Heuresis is the encoding layer for companies. We take the business a founder
-already runs — the pricing logic, the qualification instincts, the quality
-standards, the patterns carried in their head — and render it as a system. A
-workspace of blocks, agents, and decision rules that a human and a machine can
-both read.
+- What you sell, who you serve, and how you deliver value.
+- How decisions get made and what good work looks like.
+- Who owns each responsibility and where human judgment matters.
+- The knowledge, skills, and workflows needed to do the work.
 
-The workspace is plain markdown. The agents carry the founder's judgement. The
-runtime is replaceable. What stays is the encoded company.
+Start with the real business. Capture what matters. Refine it
+through use.
 
-## Workspaces
+## Explore the public workspaces
 
-| Repo | What it is |
-|---|---|
-| [Growth-Operator-Agency](https://github.com/Heuresis/Growth-Operator-Agency) | High-ticket creator business, encoded — 41 agents across foundations, marketing, nurture, sales, launch, scale, partnerships |
-| [YouTube-Agency](https://github.com/Heuresis/YouTube-Agency) | YouTube channel, encoded — agents for ideation, hooks, retention, scripts, thumbnails, distribution |
-| [LinkedIn-Agency](https://github.com/Heuresis/LinkedIn-Agency) | B2B LinkedIn agency, encoded — ghostwriting, outbound, qualification, fulfillment, high-ticket programs |
-| [Clipping-Agency](https://github.com/Heuresis/Clipping-Agency) | Clipping agency, encoded — acquisition, onboarding, moment-scoring, editing, account warmup, distribution |
+Two starting points are available today:
 
-Each workspace is an org chart in code. Clone the folder, fill in
-`company.yaml`, and hand it to the agentic tool of your choice.
+| Workspace | What it covers |
+| --- | --- |
+| [Growth Operator Agency](https://github.com/Heuresis/Growth-Operator-Agency) | Offers, marketing, sales, launches, and growth operations for creator businesses. |
+| [YouTube Agency](https://github.com/Heuresis/YouTube-Agency) | Channel strategy, research, scripting, titles, thumbnails, and distribution. |
+
+Each contains readable files defining agent roles, skills,
+workflows, and reference knowledge.
 
 ## Get started
 
-```bash
-git clone https://github.com/Heuresis/Growth-Operator-Agency.git
-cd Growth-Operator-Agency
-./boot.sh
-./scripts/install.sh --tool claude-code
-```
+1. Choose a workspace and follow its setup guide.
+2. Add your business context, goals, and standards.
+3. Start with one useful task, review the result, and refine
+   the workspace.
 
-Eleven runtimes supported: Claude Code, GitHub Copilot, Antigravity,
-Gemini CLI, OpenCode, Cursor, Aider, Windsurf, OpenClaw, Qwen Code, Kimi Code.
-
-## How encoding works
-
-Every workspace ships in three layers:
-
-- **`SYSTEM.md`** — the boot file. Any agentic tool reads it and becomes the
-  operator of that workspace.
-- **`agents/`** — one markdown file per agent. The org chart written down,
-  with each agent's role, scope, decision authority, and escalation paths.
-- **`skills/`** — one folder per capability. Each skill produces one named
-  asset, with frameworks and reference attached.
-
-The folder is the contract. The agents carry the founder's standards into
-every output. The receipts compound.
+See each repository’s license for usage terms.
 
 ---
 
-<div align="center">
-
-<sub><a href="https://heuresis.ai">heuresis.ai</a></sub>
-
-</div>
+[Explore Heuresis →](https://www.heuresis.ai/)
