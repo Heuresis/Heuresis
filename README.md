@@ -1,51 +1,32 @@
 # Heuresis
 
-### Your company, encoded.
+**Build an AI company.**
 
-Every business has its own knowledge, judgment, and way of getting
-work done. Much of it lives across documents, tools, conversations,
-and people’s heads.
+[Heuresis](https://heuresis.ai) brings your team, company knowledge, apps, and AI employees into one workspace. You decide what your AI employees can access, teach them how you work, and turn recurring tasks into routines.
 
-Heuresis is building the encoding layer for businesses: turning
-that knowledge into a company workspace that people and AI can
-understand and use.
+Take a YouTube agency. A producer picks a topic. An AI employee checks past videos, reads the client brief, and drafts three hooks in the channel’s voice. An editor picks one and explains why. The team can save that feedback as guidance for the next script.
 
-The goal is a workspace you own, can inspect, and can improve as
-your business grows.
+That’s what we mean by **encoding a company**. You make the decisions, standards, and handoffs behind good work clear enough for people and AI to use again.
 
-## What does it mean to encode a company?
+## What we share on GitHub
 
-Make how the business works explicit:
+We’re building a collection of resources for people running companies with AI and developers building apps for them.
 
-- What you sell, who you serve, and how you deliver value.
-- How decisions get made and what good work looks like.
-- Who owns each responsibility and where human judgment matters.
-- The knowledge, skills, and workflows needed to do the work.
+### Encoded companies
 
-Start with the real business. Capture what matters. Refine it
-through use.
+Explore the files behind two working examples. Each includes agent roles, skills, workflows, and reference material you can adapt to your business.
 
-## Explore the public workspaces
-
-Two starting points are available today:
-
-| Workspace | What it covers |
+| Company | What you can explore |
 | --- | --- |
-| [Growth Operator Agency](https://github.com/Heuresis/Growth-Operator-Agency) | Offers, marketing, sales, launches, and growth operations for creator businesses. |
-| [YouTube Agency](https://github.com/Heuresis/YouTube-Agency) | Channel strategy, research, scripting, titles, thumbnails, and distribution. |
+| [Growth Operator Agency](https://github.com/Heuresis/Growth-Operator-Agency) | How a creator business shapes an offer, nurtures leads, and runs a launch. |
+| [YouTube Agency](https://github.com/Heuresis/YouTube-Agency) | How a channel takes a video from topic research through scripting, packaging, and distribution. |
 
-Each contains readable files defining agent roles, skills,
-workflows, and reference knowledge.
+Start with one workflow you already run. Follow the repository’s setup guide, add a real brief and an example of work you like, then review the first result with your team.
 
-## Get started
+### Heuresis App SDK and templates
 
-1. Choose a workspace and follow its setup guide.
-2. Add your business context, goals, and standards.
-3. Start with one useful task, review the result, and refine
-   the workspace.
+**Coming soon.** We’ll publish the Heuresis App SDK, starter templates, and example apps here so you can build tools for your own workspace. Think of a production board where an editor can see each video’s brief, script, and review status in one place.
+
+[Explore Heuresis](https://heuresis.ai) · [Read the docs](https://www.heuresis.ai/docs)
 
 See each repository’s license for usage terms.
-
----
-
-[Explore Heuresis →](https://www.heuresis.ai/)
